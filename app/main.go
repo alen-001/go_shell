@@ -28,7 +28,7 @@ func (a *AutoCompleter) Do(line []rune, pos int) ([][]rune, int){
 		addPathExecutables(input)
 	}
 	suggestions:=t.Suggestions(input)
-	// suggestions=append(suggestions, getFilepaths(input)...)
+	suggestions=append(suggestions, getFilepaths(input)...)
 	if len(suggestions)==0{
 		fmt.Print(string(readline.CharBell))
 		return nil,0
@@ -51,6 +51,10 @@ func addPathExecutables(prefix string){
 			}
 		}
 	}
+}
+func getFilepaths(input string)[]string{
+	var results []string
+	return results
 }
 //use map for O(1) lookup and struct{} for minimal memory overhead
 func main() {
@@ -153,6 +157,7 @@ func main() {
 		}
 	}
 }
+
 func findExec(target string) string {
 	pathEnv := os.Getenv("PATH")
 	dirs:=strings.Split(pathEnv,":")
