@@ -163,7 +163,7 @@ func findExec(target string) string {
 			return path
 		}
 	}
-	//mode returns execute bits 
+	//info.mode returns execute bits 
 	//eg -rwxr-xr-- 
 	// means rwx r-x r-- 
 	//owners can read write execute group can read and execute and others can only read 

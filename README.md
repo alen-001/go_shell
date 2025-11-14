@@ -5,7 +5,7 @@ shell commands like `cd`, `pwd`, `echo` etc.
 ## Installation
 clone the repo:
 ```bash
-git clone
+git clone https://github.com/alen-001/go_shell.git
 ```
 install dependencies:
 ```bash 
@@ -22,4 +22,11 @@ go run ./app
 - [x] Implement builtin commands like `cd`, `pwd`, `echo`
 - [x] Implement external command execution
 - [x] Handle auto-completion of commands and file paths
-- [ ] Handle command arguments and flags
+- [X] Handle command arguments and flags
+- [ ] Implement piping and redirection
+- [ ] Add support for environment variables
+- [ ] Implement command history and persistence
+- [ ] Implement scripting capabilities
+
+## Contributing
+Feel free to fork the repository and submit pull requests. Any contributions, issues, or feature requests are welcome!
